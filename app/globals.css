@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 217 33% 10%;
+    --foreground: 210 20% 90%;
+    --card: 217 30% 13%;
+    --card-foreground: 210 20% 90%;
+    --popover: 217 30% 13%;
+    --popover-foreground: 210 20% 90%;
+    --primary: 166 72% 60%;
+    --primary-foreground: 217 33% 10%;
+    --secondary: 217 25% 18%;
+    --secondary-foreground: 210 20% 80%;
+    --muted: 217 25% 18%;
+    --muted-foreground: 215 15% 55%;
+    --accent: 166 72% 60%;
+    --accent-foreground: 217 33% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217 20% 20%;
+    --input: 217 20% 20%;
+    --ring: 166 72% 60%;
+    --chart-1: 166 72% 60%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 217 33% 10%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 166 72% 60%;
+    --sidebar-primary-foreground: 217 33% 10%;
+    --sidebar-accent: 217 25% 18%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 217 20% 20%;
+    --sidebar-ring: 166 72% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: hsl(166 72% 60% / 0.3);
+  color: hsl(210 20% 95%);
+}
